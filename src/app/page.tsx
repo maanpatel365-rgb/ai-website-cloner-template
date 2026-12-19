@@ -1,9 +1,11 @@
+import { AuthShell } from "@/components/sites/transformeros/AuthShell";
+import { LoginForm } from "@/components/sites/transformeros/AuthForms";
+
+// The source redirects signed-out visitors from "/" to "/login"; both render the sign-in screen here.
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-muted-foreground">
-        Clone target not yet built. Run <code className="font-mono text-foreground">/clone-website</code> to start.
-      </p>
-    </main>
+    <AuthShell sheet={1}>
+      <LoginForm />
+    </AuthShell>
   );
 }
